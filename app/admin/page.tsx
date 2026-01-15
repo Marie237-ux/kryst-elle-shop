@@ -61,7 +61,22 @@ export default function AdminPage() {
     'France',
     'Londres',
     'Corée du Sud',
-    'Japon'
+    'Japon',
+    'Nigeria',
+    'Côte d\'Ivoire',
+    'Sénégal',
+    'Ghana',
+    'Cameroun',
+    'Kenya',
+    'Afrique du Sud',
+    'Chine',
+    'Inde',
+    'Brésil',
+    'Canada',
+    'Allemagne',
+    'Italie',
+    'Espagne',
+    'Autre'
   ]
 
   const laboratories = [
